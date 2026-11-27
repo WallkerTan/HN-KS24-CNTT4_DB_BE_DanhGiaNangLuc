@@ -2,6 +2,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "CinemaBoxApplication",
+            "request": "launch",
+            "mainClass": "vn.rikkei.cinemabox.CinemaBoxApplication",
+            "projectName": "cinemabox"
+        },
+        {
+            "type": "java",
             "name": "Spring Boot-CinemaBoxApplication<vn.rikkei-cinemabox>",
             "request": "launch",
             "cwd": "${workspaceFolder}",
